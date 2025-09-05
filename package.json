@@ -1,0 +1,35 @@
+{
+  "name": "@austin/mcp-calculator",
+  "version": "1.0.0",
+  "description": "Austin's MCP Calculator Server with add function and greeting",
+  "main": "dist/server.js",
+  "type": "module",
+  "bin": {
+    "austin-mcp": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node --esm src/server.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "keywords": ["mcp", "calculator", "model-context-protocol"],
+  "author": "Austin",
+  "license": "MIT",
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
